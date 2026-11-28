@@ -1,0 +1,114 @@
+/* Pure page ka background aur text color */
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Green color highlight ke liye */
+.highlight {
+    color: #28a745;
+}
+
+/* Custom Green Button */
+.btn-green {
+    background-color: #28a745;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-green:hover {
+    background-color: #218838;
+    color: #ffffff;
+}
+
+/* Hero Section ki styling */
+.hero-box {
+    min-height: calc(100vh - 56px);
+    display: flex;
+    align-items: center;
+    padding: 60px 0;
+    position: relative;
+    isolation: isolate;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.68)),
+        url("images/hero-gym-background.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+.hero-box h1,
+.hero-box p {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+}
+
+/* Phone image ko mobile frame jaisa look dene ke liye */
+.app-mockup {
+    border: 4px solid #333333;
+    border-radius: 25px;
+    width: auto;
+    max-width: 100%;
+    max-height: 620px;
+    object-fit: contain;
+}
+
+/* Feature Cards ki styling */
+.feature-card {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* Card par mouse le jane par halka upar uthega */
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #28a745;
+}
+
+/* Screenshots section ka background */
+.bg-light-dark {
+    background-color: #181818;
+}
+
+.screen-img {
+    border: 3px solid #333333;
+    border-radius: 20px;
+    width: auto;
+    max-width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+}
+
+/* Bottom Download Box */
+.download-box {
+    background-color: #28a745;
+    color: #ffffff;
+    border-radius: 20px;
+}
+
+/* Keep the app screenshot visible above the full-screen gym background */
+.app-mockup {
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.55);
+}
+
+@media (max-width: 767.98px) {
+    .hero-box {
+        min-height: calc(100vh - 56px);
+        padding: 48px 0;
+        background-position: center center;
+    }
+
+    .app-mockup {
+        max-height: 480px;
+        margin-top: 12px;
+    }
+}
